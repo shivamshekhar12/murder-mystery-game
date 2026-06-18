@@ -19,7 +19,7 @@ from typing import Optional, Tuple
 # ─────────────────────────────────────────────
 #  GEMINI API KEY
 # ─────────────────────────────────────────────
-GEMINI_API_KEY = "AQ.Ab8RN6LLbO0J-eICWmgZQiCtDc_7CQb3HY6tOhmmGE493WvFKg"
+GEMINI_API_KEY = ""
 GEMINI_API_URL = (
     "https://generativelanguage.googleapis.com/v1beta/models/"
     "gemini-2.0-flash:generateContent?key=" + GEMINI_API_KEY
